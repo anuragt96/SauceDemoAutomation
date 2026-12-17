@@ -21,7 +21,7 @@ export default defineConfig({
     trace: 'on-first-retry',
     video: 'on-first-retry',
     screenshot: 'only-on-failure',
-    headless: false,
+    headless: process.env.CI ? true : false,
     baseURL: process.env.BASE_URL,
     testIdAttribute: 'data-test',
     ignoreHTTPSErrors: true,

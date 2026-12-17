@@ -31,3 +31,11 @@ npm run agent:assertions    # audit specs
 npm run agent:locators      # audit page locators
 npm run agent:report        # summarize failures
 ```
+
+## GitHub Actions
+
+Daily run at **11:00 AM IST** (cron `30 5 * * *` UTC) via `.github/workflows/daily-playwright.yml`.
+
+- Also runnable manually: Actions → **Daily Playwright Tests** → **Run workflow**
+- Optional repo **Variables**: `BASE_URL`, `STANDARD_USER`, `LOCKED_OUT_USER`, `PROBLEM_USER`
+- Optional repo **Secret**: `PASSWORD` (defaults to Sauce Demo `secret_sauce` if unset)
