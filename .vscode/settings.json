@@ -1,0 +1,5 @@
+{
+  "playwright.configPath": "playwright.config.js",
+  "playwright.runGlobalSetupOnEachRun": true,
+  "nodejs.testing.exclude": ["${workspaceFolder}/tests/**"]
+}

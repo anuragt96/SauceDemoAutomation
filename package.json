@@ -1,0 +1,23 @@
+{
+  "name": "saucedemoautomation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "agent:debugger": "node \"Agents/Debugger/run.mjs\"",
+    "agent:flake": "node \"Agents/Flakiness handler/run.mjs\"",
+    "agent:assertions": "node \"Agents/AssertionAuditor/run.mjs\"",
+    "agent:locators": "node \"Agents/LocatorHealer/run.mjs\"",
+    "agent:report": "node \"Agents/ReportSummarizer/run.mjs\"",
+    "agent:all-static": "npm run agent:assertions && npm run agent:locators && npm run agent:report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
+    "dotenv": "^16.6.1"
+  }
+}
